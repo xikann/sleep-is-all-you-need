@@ -36,7 +36,7 @@ A single-player dream on a train, made with Unreal Engine 5 for Mac.
 建议戴耳机。
 
 ### 已知
-- 整章由自动操作跑通，还没有人从头到尾手动玩过；手柄只用模拟按键测过，没有插真手柄试过。
+- 手柄只用模拟按键测过，没有插真手柄试过。
 - 在 M4 上大约每秒 45 到 60 帧。
 
 
