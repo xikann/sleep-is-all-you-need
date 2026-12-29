@@ -17,7 +17,7 @@ A single-player dream on a train, made with Unreal Engine 5 for Mac.
 - Apple 芯片（M1 或更新）的 Mac，macOS 14 或更新。目前没有 Windows 版
 
 ### 打开
-1. 下载 `Sleep-Is-All-You-Need-0.2.0-mac-arm64.zip`，双击解压，把 `Sleep Is All You Need.app` 放进“应用程序”。
+1. 下载 `Sleep-Is-All-You-Need-0.2.1-mac-arm64.zip`，双击解压，把 `Sleep Is All You Need.app` 放进“应用程序”。
 2. 双击打开。游戏没有经过 Apple 公证，第一次会被拦下：到“系统设置 → 隐私与安全性”最下面点“仍要打开”。
 3. 第一次会先“点灯”准备画面，灯全亮就开始。以后打开不用再等。
 
